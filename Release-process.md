@@ -8,9 +8,8 @@ Instructions assume a correctly configured development environment.
 
 # Releasing
 
-1. Build the source distribution: `python setup.py sdist`
-1. Build the universal wheel: `python setup.py bdist_wheel`
-1. Sanity check the distribution: `twine check dist/*`
+1. Build the `sdist` and `wheel`: `python -m build .`
+1. Check the distribution: `twine check dist/*`
 1. Upload the new release: `twine upload dist/*`
 
 Consult the [internal documentation](https://draftable.atlassian.net/wiki/spaces/Products/pages/1068498945/Client+Libraries) (Draftable employees only) for credentials suitable for publishing.
